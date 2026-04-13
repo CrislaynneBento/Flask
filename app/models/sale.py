@@ -6,3 +6,4 @@ class Sale(BaseModel):
     produto_id: str
     quantidade: int
     valor_total: float
+    
